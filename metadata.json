@@ -1,0 +1,8 @@
+{
+  "name": "Events Aggregator",
+  "description": "A high-performance full-stack event discovery platform for Sydney, featuring automated scraping simulations, lead generation, admin management, and a Gemini-powered recommendation assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
